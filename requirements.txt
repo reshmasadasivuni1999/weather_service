@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+httpx
+SQLAlchemy
+pandas
+matplotlib
+reportlab
+jinja2

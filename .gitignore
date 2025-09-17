@@ -1,0 +1,44 @@
+# Python
+_pycache_/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# SQLite database
+*.sqlite3
+weather.db
+
+# VSCode project settings
+.vscode/
+.history/
+
+# MacOS, Linux, Windows hidden files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints (if you ever add .ipynb)
+.ipynb_checkpoints/
+
+# Docker
+*.pid
+
+# Exported files (if you generate files)
+*.xlsx
+*.pdf
+*.csv
+
+# Test/coverage reports
+htmlcov/
+.tox/
+.coverage
+coverage.xml
+.cache
+
+# Misc
+*.bak
